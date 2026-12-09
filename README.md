@@ -2,7 +2,7 @@
 
 Programa para Windows que **consolida o valor de notas fiscais eletrônicas (NF-e) a partir de arquivos XML**, organizado por pasta, com visual no estilo **Windows 98**.
 
-<!-- Dica: coloque aqui uma captura de tela, por exemplo:  ![Tela principal](docs/tela.png)  -->
+<img width="918" height="617" alt="Exemplo" src="https://github.com/user-attachments/assets/f9a07be5-c273-4aec-a3b4-115c92385196" />
 
 ## O que ele faz
 

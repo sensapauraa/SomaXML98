@@ -1,0 +1,13 @@
+# Pastas geradas pela compilação (não precisam ir para o GitHub)
+bin/
+obj/
+publish/
+
+# Arquivos do Visual Studio / pessoais
+.vs/
+*.user
+*.suo
+
+# Arquivos temporários
+*.log
+Thumbs.db

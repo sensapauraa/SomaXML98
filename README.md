@@ -1,0 +1,66 @@
+# Soma XMLs
+
+Programa para Windows que **consolida o valor de notas fiscais eletrônicas (NF-e) a partir de arquivos XML**, organizado por pasta, com visual no estilo **Windows 98**.
+
+<!-- Dica: coloque aqui uma captura de tela, por exemplo:  ![Tela principal](docs/tela.png)  -->
+
+## O que ele faz
+
+- Soma o valor pago (`vPag`) das NF-e de uma ou várias pastas e mostra o **total por pasta** e o **total geral**.
+- Aceita **pastas** e também **arquivos XML avulsos** (pelos botões ou arrastando do Explorador).
+- Cada nota tem uma **caixa de seleção**: desmarque as que não devem entrar na soma. Notas de R$ 0,00 começam desmarcadas.
+- **Filtro por emissor**: só deixa marcadas as notas de determinado emitente (CNPJ, razão social ou nome fantasia).
+- Colunas de **cliente e cidade de destino**, além de qualquer outra informação do XML que você quiser (por tag ou caminho, com sugestões prontas).
+- Reordenar colunas arrastando o título, ordenar clicando na coluna e ajustar a largura.
+- Marcar pastas como **concluídas** (riscadas e cinza) e **mover/devolver** a pasta para outro local com um botão.
+- Opções de aparência (cores, tamanho da letra, altura das linhas, lista de pastas em 1, 2 ou 3 colunas). As configurações ficam salvas.
+
+## Como usar
+
+1. Baixe o arquivo `somaxml98.exe` na página de [Releases](../../releases).
+2. Dê dois cliques para abrir. Não precisa instalar.
+3. Clique em **Adicionar pastas** (ou **Adicionar XMLs**), ou arraste pastas do Explorador para a lista.
+4. Clique em **Somar**. Clique no nome de uma pasta para ver as notas dela.
+
+> **Aviso do Windows:** como o programa não tem assinatura digital paga, o Windows pode mostrar "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**.
+
+### Requisitos
+
+- Windows 10 ou 11, 64 bits.
+- Se o `.exe` baixado for a versão "pequena", é preciso ter o [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) instalado. A versão "completa" já traz tudo e não precisa de nada.
+
+## Como compilar
+
+Precisa do [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0). Dentro da pasta do projeto:
+
+```
+dotnet run
+```
+
+Para gerar um único `.exe` (fica em `bin\Release\net8.0-windows\win-x64\publish\`):
+
+```
+dotnet publish -c Release
+```
+
+Para gerar um `.exe` que funciona em qualquer Windows, sem instalar o .NET:
+
+```
+dotnet publish -c Release --self-contained true -p:EnableCompressionInSingleFile=true
+```
+
+## Onde ficam as configurações
+
+Em `%AppData%\SomaXml98\config.json`. Para voltar ao padrão, use **Opções > Restaurar padrão** ou apague esse arquivo.
+
+## Privacidade
+
+O programa funciona **100% no seu computador**: ele lê os XMLs que você escolher e não envia nada pela internet.
+
+## Créditos
+
+Idealizado por João Vitor Zago e desenvolvido via Claude IA.
+
+## Licença
+
+Distribuído sob a licença [MIT](LICENSE).

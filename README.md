@@ -17,7 +17,8 @@ Programa para Windows que **consolida o valor de notas fiscais eletrônicas (NF-
 
   <img width="484" height="508" alt="Exemplo 3" src="https://github.com/user-attachments/assets/0d26b5a0-49fb-40d0-a83d-e82ee867aade" />
 
-  <img width="483" height="508" alt="Exemplo 2" src="https://github.com/user-attachments/assets/f9211482-6263-4764-a472-b1f20973f079" />
+  <img width="485" height="509" alt="Exemplo 2" src="https://github.com/user-attachments/assets/4abed695-485e-4822-aae1-9638a429e5f0" />
+
 
 ## Como usar
 

@@ -15,6 +15,10 @@ Programa para Windows que **consolida o valor de notas fiscais eletrônicas (NF-
 - Marcar pastas como **concluídas** e **mover/devolver** a pasta para outro local com um botão.
 - Opções de aparência (cores, tamanho da letra, altura das linhas, lista de pastas em 1, 2 ou 3 colunas).
 
+  <img width="484" height="508" alt="Exemplo 3" src="https://github.com/user-attachments/assets/0d26b5a0-49fb-40d0-a83d-e82ee867aade" />
+
+  <img width="483" height="508" alt="Exemplo 2" src="https://github.com/user-attachments/assets/f9211482-6263-4764-a472-b1f20973f079" />
+
 ## Como usar
 
 1. Baixe o arquivo `somaxml98.exe` na página de [Releases](../../releases).

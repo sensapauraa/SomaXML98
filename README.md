@@ -7,13 +7,13 @@ Programa para Windows que **consolida o valor de notas fiscais eletrônicas (NF-
 ## O que ele faz
 
 - Soma o valor pago (`vPag`) das NF-e de uma ou várias pastas e mostra o **total por pasta** e o **total geral**.
-- Aceita **pastas** e também **arquivos XML avulsos** (pelos botões ou arrastando do Explorador).
-- Cada nota tem uma **caixa de seleção**: desmarque as que não devem entrar na soma. Notas de R$ 0,00 começam desmarcadas.
+- Aceita **pastas** e também **arquivos XML avulsos**.
+- Cada nota tem uma **caixa de seleção**: desmarque as que não devem entrar na soma. Notas sem financeiro (R$ 0,00) não entram na soma.
 - **Filtro por emissor**: só deixa marcadas as notas de determinado emitente (CNPJ, razão social ou nome fantasia).
 - Colunas de **cliente e cidade de destino**, além de qualquer outra informação do XML que você quiser (por tag ou caminho, com sugestões prontas).
-- Reordenar colunas arrastando o título, ordenar clicando na coluna e ajustar a largura.
-- Marcar pastas como **concluídas** (riscadas e cinza) e **mover/devolver** a pasta para outro local com um botão.
-- Opções de aparência (cores, tamanho da letra, altura das linhas, lista de pastas em 1, 2 ou 3 colunas). As configurações ficam salvas.
+- Reordenar colunas.
+- Marcar pastas como **concluídas** e **mover/devolver** a pasta para outro local com um botão.
+- Opções de aparência (cores, tamanho da letra, altura das linhas, lista de pastas em 1, 2 ou 3 colunas).
 
 ## Como usar
 
